@@ -11,7 +11,7 @@ AIを単なるソフトウェアではなく、巨大な産業構造として理
 ※本番組の音声はAI音声技術を活用して制作しています]]></description>
 <language>ja</language>
 <copyright>AI産業研究所</copyright>
-<lastBuildDate>Fri, 11 Dec 2026 20:49:36 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 13:25:09 +0900</lastBuildDate>
 <itunes:author>AI産業研究所</itunes:author>
 <itunes:summary><![CDATA[生成AIの裏側で拡大するインフラ産業を解説する番組です。
 テーマは、AIデータセンター、GPU、半導体、電力、冷却、通信ネットワーク、クラウド、投資マネー。
@@ -24,6 +24,19 @@ AIを単なるソフトウェアではなく、巨大な産業構造として理
 <image><url>https://ai-industry-map.github.io/podcast/cover.jpg</url><title>AI時代の産業地図</title><link>https://podcasters.spotify.com/pod/show/43od5n5f7c</link></image>
 <itunes:owner><itunes:name>AI産業研究所</itunes:name><itunes:email>t.sawada@fuji-am.com</itunes:email></itunes:owner>
 <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+<item>
+<title>【11月時点で目標を42%下回る】OpenAIの法人向け売上が鈍化と米紙報道｜AI投資不安の週に出た「払い手」の数字</title>
+<itunes:title>【11月時点で目標を42%下回る】OpenAIの法人向け売上が鈍化と米紙報道｜AI投資不安の週に出た「払い手」の数字</itunes:title>
+<description><![CDATA[<p>この動画は2026年12月時点の情報です。<br><br>OpenAIの法人向け製品の売上が、10〜12月の社内目標を42%下回っていると、米紙ウォール・ストリート・ジャーナルが報じました（日本時間12月12日）。AIのデータセンター投資にお金が続くのか、市場が不安を強めた週に出た数字です。何が報じられたのか、なぜインフラ産業に関わるのかを、約3分半で解説します。<br><br>▼この回で分かること<br>・報じられた数字：法人向け製品の売上が社内目標を42%下回る（11月時点の途中経過）<br>・10月から11月の伸び：個人向け6%、法人の顧客向け1%<br>・理由として報じられた、11月の新モデルの不振<br>・なぜインフラ産業に関わるか：投資はAI企業が払い続ける前提<br>・先週の動き：データセンターの建設停止、米国株と日経平均の下落<br>・次に見るポイント：12月の売上、資金調達、オラクルの決算<br><br>▼出典<br>・The Wall Street Journal（米国時間2026年12月11日）の報道。内容は Bloomberg、TechCrunch（12月12日）などの記事で確認<br>・Reuters（2026年12月11日、12月14日）<br>・日本経済新聞（2026年12月11日、日経平均の終値）<br>・計算資源への支払いの約束（約7500億ドル）、年換算の売上（約500億ドル）は、12月上旬までの各社報道<br><br>売上や目標の数字は報道によるもので、OpenAIが公表したものではありません。<br>この番組は特定の銘柄や投資行動を推奨するものではありません。<br>音声とキャラクターは生成AIで制作しています。<br><br>▼動画（YouTube）<br><a href="https://www.youtube.com/watch?v=plKx53klK1o">https://www.youtube.com/watch?v=plKx53klK1o</a></p>]]></description>
+<content:encoded><![CDATA[<p>この動画は2026年12月時点の情報です。<br><br>OpenAIの法人向け製品の売上が、10〜12月の社内目標を42%下回っていると、米紙ウォール・ストリート・ジャーナルが報じました（日本時間12月12日）。AIのデータセンター投資にお金が続くのか、市場が不安を強めた週に出た数字です。何が報じられたのか、なぜインフラ産業に関わるのかを、約3分半で解説します。<br><br>▼この回で分かること<br>・報じられた数字：法人向け製品の売上が社内目標を42%下回る（11月時点の途中経過）<br>・10月から11月の伸び：個人向け6%、法人の顧客向け1%<br>・理由として報じられた、11月の新モデルの不振<br>・なぜインフラ産業に関わるか：投資はAI企業が払い続ける前提<br>・先週の動き：データセンターの建設停止、米国株と日経平均の下落<br>・次に見るポイント：12月の売上、資金調達、オラクルの決算<br><br>▼出典<br>・The Wall Street Journal（米国時間2026年12月11日）の報道。内容は Bloomberg、TechCrunch（12月12日）などの記事で確認<br>・Reuters（2026年12月11日、12月14日）<br>・日本経済新聞（2026年12月11日、日経平均の終値）<br>・計算資源への支払いの約束（約7500億ドル）、年換算の売上（約500億ドル）は、12月上旬までの各社報道<br><br>売上や目標の数字は報道によるもので、OpenAIが公表したものではありません。<br>この番組は特定の銘柄や投資行動を推奨するものではありません。<br>音声とキャラクターは生成AIで制作しています。<br><br>▼動画（YouTube）<br><a href="https://www.youtube.com/watch?v=plKx53klK1o">https://www.youtube.com/watch?v=plKx53klK1o</a></p>]]></content:encoded>
+<guid isPermaLink="false">ai-industry-map-news-07</guid>
+<pubDate>Mon, 14 Dec 2026 13:24:47 +0900</pubDate>
+<enclosure url="https://ai-industry-map.github.io/podcast/audio/20261214_news07.mp3" length="4566765" type="audio/mpeg"/>
+<itunes:duration>00:03:48</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.youtube.com/watch?v=plKx53klK1o</link>
+</item>
 <item>
 <title>【対中チップ規制に暗雲】規制を含む米国防法案、下院で審議入りを否決｜エヌビディア騒動で勢いづいた規制と中国の「対抗措置」</title>
 <itunes:title>【対中チップ規制に暗雲】規制を含む米国防法案、下院で審議入りを否決｜エヌビディア騒動で勢いづいた規制と中国の「対抗措置」</itunes:title>
