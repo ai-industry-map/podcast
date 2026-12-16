@@ -11,7 +11,7 @@ AIを単なるソフトウェアではなく、巨大な産業構造として理
 ※本番組の音声はAI音声技術を活用して制作しています]]></description>
 <language>ja</language>
 <copyright>AI産業研究所</copyright>
-<lastBuildDate>Mon, 14 Dec 2026 13:25:09 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 12:52:51 +0900</lastBuildDate>
 <itunes:author>AI産業研究所</itunes:author>
 <itunes:summary><![CDATA[生成AIの裏側で拡大するインフラ産業を解説する番組です。
 テーマは、AIデータセンター、GPU、半導体、電力、冷却、通信ネットワーク、クラウド、投資マネー。
@@ -24,6 +24,19 @@ AIを単なるソフトウェアではなく、巨大な産業構造として理
 <image><url>https://ai-industry-map.github.io/podcast/cover.jpg</url><title>AI時代の産業地図</title><link>https://podcasters.spotify.com/pod/show/43od5n5f7c</link></image>
 <itunes:owner><itunes:name>AI産業研究所</itunes:name><itunes:email>t.sawada@fuji-am.com</itunes:email></itunes:owner>
 <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+<item>
+<title>オラクル、AI投資の資金を2030年度まで確保と発表｜顧客の前払いなどで1100億ドル分の支払いを先送り</title>
+<itunes:title>オラクル、AI投資の資金を2030年度まで確保と発表｜顧客の前払いなどで1100億ドル分の支払いを先送り</itunes:title>
+<description><![CDATA[<p>この動画は2026年12月時点の情報です。<br><br>オラクルが9〜11月の決算で、AI向けの投資に必要な資金は2030年度（2030年5月期）まで確保したと発表しました（米国時間12月14日）。3か月の設備投資は約310億ドル、現金の収支は244億ドルの赤字。資金の柱は、顧客と仕入れ先との取り決めによる約1100億ドル分の支払いの先送りです。中身と受け止めを約3分半で解説します。<br><br>▼この回で分かること<br>・決算の数字：売上221億ドル（38%増）、クラウドのインフラ事業100億ドル（146%増）<br>・お金の出入り：設備投資 約310億ドル、フリーキャッシュフローは244億ドルの赤字<br>・資金の用意：株式と社債で200億ドル、約1100億ドル分の先送り（前払い400億、顧客が持ち込む機器450億、仕入れ先からの融資250億）<br>・契約の残高：6380億ドル。新しい規制で一部の契約を外したとの説明<br>・受け止め：Reutersが伝える見方と、TechCrunchの指摘<br><br>▼出典<br>・オラクルの決算資料（2026年12月14日）と決算説明会<br>・Reuters、Bloomberg、TechCrunch（2026年12月14〜15日）<br><br>前の四半期の契約の残高（6640億ドル）と株価の動きは報道によるものです。<br>この番組は特定の銘柄や投資行動を推奨するものではありません。<br>音声とキャラクターは生成AIで制作しています。<br><br>▼動画（YouTube）<br><a href="https://www.youtube.com/watch?v=coc3Aq_ufls">https://www.youtube.com/watch?v=coc3Aq_ufls</a></p>]]></description>
+<content:encoded><![CDATA[<p>この動画は2026年12月時点の情報です。<br><br>オラクルが9〜11月の決算で、AI向けの投資に必要な資金は2030年度（2030年5月期）まで確保したと発表しました（米国時間12月14日）。3か月の設備投資は約310億ドル、現金の収支は244億ドルの赤字。資金の柱は、顧客と仕入れ先との取り決めによる約1100億ドル分の支払いの先送りです。中身と受け止めを約3分半で解説します。<br><br>▼この回で分かること<br>・決算の数字：売上221億ドル（38%増）、クラウドのインフラ事業100億ドル（146%増）<br>・お金の出入り：設備投資 約310億ドル、フリーキャッシュフローは244億ドルの赤字<br>・資金の用意：株式と社債で200億ドル、約1100億ドル分の先送り（前払い400億、顧客が持ち込む機器450億、仕入れ先からの融資250億）<br>・契約の残高：6380億ドル。新しい規制で一部の契約を外したとの説明<br>・受け止め：Reutersが伝える見方と、TechCrunchの指摘<br><br>▼出典<br>・オラクルの決算資料（2026年12月14日）と決算説明会<br>・Reuters、Bloomberg、TechCrunch（2026年12月14〜15日）<br><br>前の四半期の契約の残高（6640億ドル）と株価の動きは報道によるものです。<br>この番組は特定の銘柄や投資行動を推奨するものではありません。<br>音声とキャラクターは生成AIで制作しています。<br><br>▼動画（YouTube）<br><a href="https://www.youtube.com/watch?v=coc3Aq_ufls">https://www.youtube.com/watch?v=coc3Aq_ufls</a></p>]]></content:encoded>
+<guid isPermaLink="false">ai-industry-map-news-08</guid>
+<pubDate>Wed, 16 Dec 2026 12:52:47 +0900</pubDate>
+<enclosure url="https://ai-industry-map.github.io/podcast/audio/20261216_news08.mp3" length="4508205" type="audio/mpeg"/>
+<itunes:duration>00:03:45</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.youtube.com/watch?v=coc3Aq_ufls</link>
+</item>
 <item>
 <title>【11月時点で目標を42%下回る】OpenAIの法人向け売上が鈍化と米紙報道｜AI投資不安の週に出た「払い手」の数字</title>
 <itunes:title>【11月時点で目標を42%下回る】OpenAIの法人向け売上が鈍化と米紙報道｜AI投資不安の週に出た「払い手」の数字</itunes:title>
