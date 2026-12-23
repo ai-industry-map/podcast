@@ -11,7 +11,7 @@ AIを単なるソフトウェアではなく、巨大な産業構造として理
 ※本番組の音声はAI音声技術を活用して制作しています]]></description>
 <language>ja</language>
 <copyright>AI産業研究所</copyright>
-<lastBuildDate>Fri, 18 Dec 2026 11:37:02 +0900</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:39:58 +0900</lastBuildDate>
 <itunes:author>AI産業研究所</itunes:author>
 <itunes:summary><![CDATA[生成AIの裏側で拡大するインフラ産業を解説する番組です。
 テーマは、AIデータセンター、GPU、半導体、電力、冷却、通信ネットワーク、クラウド、投資マネー。
@@ -24,6 +24,19 @@ AIを単なるソフトウェアではなく、巨大な産業構造として理
 <image><url>https://ai-industry-map.github.io/podcast/cover.jpg</url><title>AI時代の産業地図</title><link>https://podcasters.spotify.com/pod/show/43od5n5f7c</link></image>
 <itunes:owner><itunes:name>AI産業研究所</itunes:name><itunes:email>t.sawada@fuji-am.com</itunes:email></itunes:owner>
 <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+<item>
+<title>米最大の送電網、3年後の電力が16ギガワット足りず｜データセンター需要が急増、不足は前回の2倍超で一部に停電の恐れも</title>
+<itunes:title>米最大の送電網、3年後の電力が16ギガワット足りず｜データセンター需要が急増、不足は前回の2倍超で一部に停電の恐れも</itunes:title>
+<description><![CDATA[<p>この動画は2026年12月時点の情報です。<br><br>アメリカ東部と中西部の13州とワシントンにまたがる、アメリカ最大の送電網を運営するPJMが、2029年6月からの1年分の電力を確保するオークションの結果を発表しました（米国時間12月22日）。確保できた量は必要な量を1万6313メガワット下回り、不足は前の2回のそれぞれ2倍超。PJMは、需要の伸びの主な原因はデータセンターだと説明しています。中身と受け止めを約3分半で解説します。<br><br>▼この回で分かること<br>・PJMとは：約6700万人に電気を届ける送電網の運営団体<br>・結果：不足1万6313メガワット、予備の余裕は目標20.4%に対し7.1%<br>・なぜ足りないか：データセンターによる需要の伸びと、発電所の供給の減少<br>・価格：国が認めた上限の1メガワット1日あたり337.83ドル、総額162億ドル<br>・停電の警告：早ければ2027年夏、余裕のない地域で計画停電の恐れ<br>・受け止め：PJMのトップ、ブルームバーグ、消費者の代表<br><br>▼出典<br>・PJMの発表（2026年12月22日）と、今月の警告<br>・Bloomberg（2026年12月22日）、AP通信などの報道<br><br>停電の恐れがある地域、元委員長の発言、消費者の代表の批判は報道によるものです。<br>この番組は特定の銘柄や投資行動を推奨するものではありません。<br>音声とキャラクターは生成AIで制作しています。<br><br>▼動画（YouTube）<br><a href="https://www.youtube.com/watch?v=m7ugL--MDk0">https://www.youtube.com/watch?v=m7ugL--MDk0</a></p>]]></description>
+<content:encoded><![CDATA[<p>この動画は2026年12月時点の情報です。<br><br>アメリカ東部と中西部の13州とワシントンにまたがる、アメリカ最大の送電網を運営するPJMが、2029年6月からの1年分の電力を確保するオークションの結果を発表しました（米国時間12月22日）。確保できた量は必要な量を1万6313メガワット下回り、不足は前の2回のそれぞれ2倍超。PJMは、需要の伸びの主な原因はデータセンターだと説明しています。中身と受け止めを約3分半で解説します。<br><br>▼この回で分かること<br>・PJMとは：約6700万人に電気を届ける送電網の運営団体<br>・結果：不足1万6313メガワット、予備の余裕は目標20.4%に対し7.1%<br>・なぜ足りないか：データセンターによる需要の伸びと、発電所の供給の減少<br>・価格：国が認めた上限の1メガワット1日あたり337.83ドル、総額162億ドル<br>・停電の警告：早ければ2027年夏、余裕のない地域で計画停電の恐れ<br>・受け止め：PJMのトップ、ブルームバーグ、消費者の代表<br><br>▼出典<br>・PJMの発表（2026年12月22日）と、今月の警告<br>・Bloomberg（2026年12月22日）、AP通信などの報道<br><br>停電の恐れがある地域、元委員長の発言、消費者の代表の批判は報道によるものです。<br>この番組は特定の銘柄や投資行動を推奨するものではありません。<br>音声とキャラクターは生成AIで制作しています。<br><br>▼動画（YouTube）<br><a href="https://www.youtube.com/watch?v=m7ugL--MDk0">https://www.youtube.com/watch?v=m7ugL--MDk0</a></p>]]></content:encoded>
+<guid isPermaLink="false">ai-industry-map-news-10</guid>
+<pubDate>Wed, 23 Dec 2026 14:39:53 +0900</pubDate>
+<enclosure url="https://ai-industry-map.github.io/podcast/audio/20261223_news10.mp3" length="4847565" type="audio/mpeg"/>
+<itunes:duration>00:04:02</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<link>https://www.youtube.com/watch?v=m7ugL--MDk0</link>
+</item>
 <item>
 <title>マイクロン、AI向けメモリは2027年分まで売り切れ｜それでも株価は時間外で下落、「ピーク」を警戒する声も</title>
 <itunes:title>マイクロン、AI向けメモリは2027年分まで売り切れ｜それでも株価は時間外で下落、「ピーク」を警戒する声も</itunes:title>
